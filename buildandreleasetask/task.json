@@ -10,8 +10,9 @@
     "version": {
         "Major": 0,
         "Minor": 2,
-        "Patch": 79
+        "Patch": 80
     },
+    "minimumAgentVersion": "3.232.1",
     "instanceNameFormat": "Instance_Name_Format",
     "inputs": [
         {
@@ -40,7 +41,10 @@
         }
     ],
     "execution": {
-        "Node": {
+        "Node24": {
+            "target": "index.js"
+        },
+        "Node20_1": {
             "target": "index.js"
         }
     }
