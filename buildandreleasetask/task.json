@@ -10,7 +10,7 @@
     "version": {
         "Major": 0,
         "Minor": 2,
-        "Patch": 80
+        "Patch": 81
     },
     "minimumAgentVersion": "3.232.1",
     "instanceNameFormat": "Instance_Name_Format",
